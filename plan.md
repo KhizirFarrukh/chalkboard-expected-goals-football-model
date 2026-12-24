@@ -18,7 +18,7 @@
 
 - Create the environment and pin dependencies.
 - Obtain the data from the sources in [info.md](info.md), read the licence terms and record versions.
-- Note the known issues before modelling: StatsBomb Open Data (attribution required by its terms) and a Kaggle European soccer database.
+- Note the known issues before modelling: StatsBomb Open Data (attribution required by its terms).
 - Fix the evaluation split and random seeds before training anything.
 
 ### Phase 1: Extract shots

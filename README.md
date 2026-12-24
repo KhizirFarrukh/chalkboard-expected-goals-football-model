@@ -27,10 +27,9 @@ The end product: an interactive shot-map app.
 
 ## Data
 
-StatsBomb Open Data (attribution required by its terms) and a Kaggle European soccer database.
+StatsBomb Open Data (attribution required by its terms).
 
 - <https://github.com/statsbomb/open-data>
-- <https://www.kaggle.com/datasets/hugomathien/soccer>
 
 Data is not stored in this repository. Download it into `data/` (git-ignored) and follow each source's licence and terms.
 

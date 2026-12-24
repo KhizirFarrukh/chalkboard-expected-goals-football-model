@@ -19,10 +19,9 @@ Goals are rare, so shot quality says more about performance than the scoreline.
 
 ## Data
 
-StatsBomb Open Data (attribution required by its terms) and a Kaggle European soccer database.
+StatsBomb Open Data (attribution required by its terms).
 
 - <https://github.com/statsbomb/open-data>
-- <https://www.kaggle.com/datasets/hugomathien/soccer>
 
 ## Approach
 
